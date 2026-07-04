@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+    <body>
+        <h1>coffee</h1>
+        <script>
+            let sales=[120,85,150,95,200,60,175];
+            let total=0;
+            let status=0;
+            
+        for(i=0;i<sales.length;i++){
+            
+
+            if (sales[i] >= 175) {
+                status = "Excellent";
+            } else if (sales[i] >= 100) {
+                status = "Good";
+            } else {
+                status = "Need Improvement";
+            }
+            
+            document.write("Day ",i+1," : ",sales[i]," cup - ",status,"<br>",);
+
+            total+=sales[i];
+
+            
+        }
+        let highest=Math.max(...sales);
+        let lowest=Math.min(...sales);
+        let avg = total / sales.length;
+        document.write("<br>","----------------------------------------","</br>","Total Sales : " , total , " cups","<br>","Averge Sales : " , avg.toFixed(2), " cups","<br>","Highest Sales : " , highest, " cups","<br>","Lowest Sales : " , lowest, " cups","<br>");
+
+        
+        </script>
+    </body>
+</html>

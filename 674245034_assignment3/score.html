@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+    <body>
+        <h1>score</h1>
+        <script>
+            let score=[ 78, 92, 45, 67, 88, 54, 39, 81, 95, 72];
+            let total=0;
+            let pass=0;
+            let fail=0;
+            for(i=0;i<score.length;i++){
+            total += score[i]
+            
+            if(score[i]>= 50){
+                pass++;
+            }else{
+                fail++;
+            }
+            }
+
+            let avg=total/score.length;
+            document.write("แสดงคะแนนทั้งหมด :",score,"<br>","แสดงคะแนนรวม :",total,"<br>","คำนวณคะแนนค่าเฉลี่ย :",avg,"<br>","จำนวนคนที่สอบผ่าน :",pass,"<br>","จำนวนคนที่สอบไม่ผ่าน :",fail,"<br>")
+        </script>
+    </body>
+</html>
